@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- CYBERSECURITY HEADER BANNER -->
-<img src="./assets/banner.jpg.png" alt="Mandip Kumar Mahto - Cyber Security Engineer Banner" width="100%" />
+<img src="./assets/Cybersecurity.png" alt="Mandip Kumar Mahto - Cyber Security Engineer Banner" width="100%" />
 
 <!-- COLOURFUL NEON GRADIENT DIVIDER -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,25:9D4EDD,50:FF2E97,75:FF9E00,100:00FF88&height=4" width="100%" />
